@@ -2,8 +2,10 @@ package com.nowcode.community;
 
 
 import com.nowcode.community.dao.DisscussPostMapper;
+import com.nowcode.community.dao.LoginTicketMapper;
 import com.nowcode.community.dao.UserMapper;
 import com.nowcode.community.entity.DiscussPost;
+import com.nowcode.community.entity.LoginTicket;
 import com.nowcode.community.entity.User;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -19,6 +21,9 @@ public class MapperTests {
 
     @Autowired
     private DisscussPostMapper disscussPostMapper;
+
+    @Autowired
+    private LoginTicketMapper  loginTicketMapper;
 
     @Test
     public void testSelectUser() {
@@ -60,4 +65,18 @@ public class MapperTests {
         int rows = disscussPostMapper.selectDiscussPostRow(101);
         System.out.println(rows);
     }
+
+    @Test
+    public void testTicket()
+    {
+//        LoginTicket loginTicket = new LoginTicket();
+//        loginTicket.setTicket("jkagsik");
+//        loginTicket.setExpired(new Date());
+//        loginTicket.setUserId(120);
+//        loginTicketMapper.insertLoginTicket(loginTicket);
+
+        LoginTicket loginTicket1=loginTicketMapper.selectbyTicket("jkagsik");
+        int ss=loginTicketMapper.updatestatus("jkagsik",2);
+    }
+
 }
