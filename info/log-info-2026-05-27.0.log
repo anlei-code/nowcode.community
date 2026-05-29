@@ -1,0 +1,73 @@
+2026-05-27 13:11:00,705 INFO [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown [GracefulShutdown.java:54] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 13:11:00,739 INFO [tomcat-shutdown] o.s.b.t.GracefulShutdown [GracefulShutdown.java:76] Graceful shutdown complete
+2026-05-27 13:11:00,742 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:349] HikariPool-1 - Shutdown initiated...
+2026-05-27 13:11:00,743 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:351] HikariPool-1 - Shutdown completed.
+2026-05-27 13:11:10,506 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:54] Starting CommunityApplication using Java 17.0.15 with PID 5084 (E:\ai-learn\community\community\target\classes started by Administrator in E:\ai-learn\community\community)
+2026-05-27 13:11:10,508 INFO [restartedMain] c.n.c.CommunityApplication [SpringApplication.java:652] No active profile set, falling back to 1 default profile: "default"
+2026-05-27 13:11:10,529 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-27 13:11:10,529 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-27 13:11:11,038 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:114] Tomcat initialized with port 8080 (http)
+2026-05-27 13:11:11,046 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:11:11,047 INFO [restartedMain] o.a.c.c.StandardService [DirectJDKLog.java:168] Starting service [Tomcat]
+2026-05-27 13:11:11,047 INFO [restartedMain] o.a.c.c.StandardEngine [DirectJDKLog.java:168] Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27 13:11:11,068 INFO [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer [WebApplicationContextInitializer.java:77] Root WebApplicationContext: initialization completed in 539 ms
+2026-05-27 13:11:11,257 INFO [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:60] Adding welcome page template: index
+2026-05-27 13:11:11,400 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Starting ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:11:11,410 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:240] Tomcat started on port 8080 (http) with context path '/community'
+2026-05-27 13:11:11,414 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:60] Started CommunityApplication in 1.151 seconds (process running for 1.534)
+2026-05-27 13:11:35,476 INFO [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/community] [DirectJDKLog.java:168] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27 13:11:35,476 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:523] Initializing Servlet 'dispatcherServlet'
+2026-05-27 13:11:35,477 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:545] Completed initialization in 1 ms
+2026-05-27 13:11:40,624 INFO [http-nio-8080-exec-3] c.z.h.HikariDataSource [HikariDataSource.java:109] HikariPool-1 - Starting...
+2026-05-27 13:11:40,771 INFO [http-nio-8080-exec-3] c.z.h.p.HikariPool [HikariPool.java:580] HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@db99b81
+2026-05-27 13:11:40,774 INFO [http-nio-8080-exec-3] c.z.h.HikariDataSource [HikariDataSource.java:122] HikariPool-1 - Start completed.
+2026-05-27 13:12:41,960 INFO [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown [GracefulShutdown.java:54] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 13:12:41,990 INFO [tomcat-shutdown] o.s.b.t.GracefulShutdown [GracefulShutdown.java:76] Graceful shutdown complete
+2026-05-27 13:12:41,993 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:349] HikariPool-1 - Shutdown initiated...
+2026-05-27 13:12:41,997 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:351] HikariPool-1 - Shutdown completed.
+2026-05-27 13:12:43,242 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:54] Starting CommunityApplication using Java 17.0.15 with PID 16012 (E:\ai-learn\community\community\target\classes started by Administrator in E:\ai-learn\community\community)
+2026-05-27 13:12:43,244 INFO [restartedMain] c.n.c.CommunityApplication [SpringApplication.java:652] No active profile set, falling back to 1 default profile: "default"
+2026-05-27 13:12:43,269 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-27 13:12:43,269 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-27 13:12:43,767 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:114] Tomcat initialized with port 8080 (http)
+2026-05-27 13:12:43,773 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:12:43,774 INFO [restartedMain] o.a.c.c.StandardService [DirectJDKLog.java:168] Starting service [Tomcat]
+2026-05-27 13:12:43,774 INFO [restartedMain] o.a.c.c.StandardEngine [DirectJDKLog.java:168] Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27 13:12:43,796 INFO [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer [WebApplicationContextInitializer.java:77] Root WebApplicationContext: initialization completed in 527 ms
+2026-05-27 13:12:43,971 INFO [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:60] Adding welcome page template: index
+2026-05-27 13:12:44,098 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Starting ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:12:44,108 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:240] Tomcat started on port 8080 (http) with context path '/community'
+2026-05-27 13:12:44,111 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:60] Started CommunityApplication in 1.135 seconds (process running for 1.378)
+2026-05-27 13:12:48,227 INFO [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/community] [DirectJDKLog.java:168] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27 13:12:48,228 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:523] Initializing Servlet 'dispatcherServlet'
+2026-05-27 13:12:48,229 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:545] Completed initialization in 1 ms
+2026-05-27 13:12:48,288 INFO [http-nio-8080-exec-1] c.z.h.HikariDataSource [HikariDataSource.java:109] HikariPool-1 - Starting...
+2026-05-27 13:12:48,467 INFO [http-nio-8080-exec-1] c.z.h.p.HikariPool [HikariPool.java:580] HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2cec1b12
+2026-05-27 13:12:48,469 INFO [http-nio-8080-exec-1] c.z.h.HikariDataSource [HikariDataSource.java:122] HikariPool-1 - Start completed.
+2026-05-27 13:13:34,720 INFO [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown [GracefulShutdown.java:54] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 13:13:34,750 INFO [tomcat-shutdown] o.s.b.t.GracefulShutdown [GracefulShutdown.java:76] Graceful shutdown complete
+2026-05-27 13:13:34,753 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:349] HikariPool-1 - Shutdown initiated...
+2026-05-27 13:13:34,756 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:351] HikariPool-1 - Shutdown completed.
+2026-05-27 13:13:36,037 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:54] Starting CommunityApplication using Java 17.0.15 with PID 20380 (E:\ai-learn\community\community\target\classes started by Administrator in E:\ai-learn\community\community)
+2026-05-27 13:13:36,039 INFO [restartedMain] c.n.c.CommunityApplication [SpringApplication.java:652] No active profile set, falling back to 1 default profile: "default"
+2026-05-27 13:13:36,063 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-27 13:13:36,064 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-27 13:13:36,554 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:114] Tomcat initialized with port 8080 (http)
+2026-05-27 13:13:36,560 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:13:36,561 INFO [restartedMain] o.a.c.c.StandardService [DirectJDKLog.java:168] Starting service [Tomcat]
+2026-05-27 13:13:36,561 INFO [restartedMain] o.a.c.c.StandardEngine [DirectJDKLog.java:168] Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-27 13:13:36,583 INFO [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer [WebApplicationContextInitializer.java:77] Root WebApplicationContext: initialization completed in 519 ms
+2026-05-27 13:13:36,762 INFO [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:60] Adding welcome page template: index
+2026-05-27 13:13:36,888 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Starting ProtocolHandler ["http-nio-8080"]
+2026-05-27 13:13:36,897 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:240] Tomcat started on port 8080 (http) with context path '/community'
+2026-05-27 13:13:36,900 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:60] Started CommunityApplication in 1.131 seconds (process running for 1.381)
+2026-05-27 13:13:40,744 INFO [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/community] [DirectJDKLog.java:168] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-27 13:13:40,744 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:523] Initializing Servlet 'dispatcherServlet'
+2026-05-27 13:13:40,745 INFO [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet [FrameworkServlet.java:545] Completed initialization in 0 ms
+2026-05-27 13:13:40,800 INFO [http-nio-8080-exec-1] c.z.h.HikariDataSource [HikariDataSource.java:109] HikariPool-1 - Starting...
+2026-05-27 13:13:40,950 INFO [http-nio-8080-exec-1] c.z.h.p.HikariPool [HikariPool.java:580] HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2cec1b12
+2026-05-27 13:13:40,954 INFO [http-nio-8080-exec-1] c.z.h.HikariDataSource [HikariDataSource.java:122] HikariPool-1 - Start completed.
+2026-05-27 21:12:36,654 INFO [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown [GracefulShutdown.java:54] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-27 21:12:36,683 INFO [tomcat-shutdown] o.s.b.t.GracefulShutdown [GracefulShutdown.java:76] Graceful shutdown complete
+2026-05-27 21:12:36,686 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:349] HikariPool-1 - Shutdown initiated...
+2026-05-27 21:12:36,687 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:351] HikariPool-1 - Shutdown completed.

@@ -1,0 +1,17 @@
+2026-05-15 14:33:05,476 INFO [SpringApplicationShutdownHook] o.s.b.t.GracefulShutdown [GracefulShutdown.java:54] Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-15 14:33:05,511 INFO [tomcat-shutdown] o.s.b.t.GracefulShutdown [GracefulShutdown.java:76] Graceful shutdown complete
+2026-05-15 14:33:05,513 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:349] HikariPool-1 - Shutdown initiated...
+2026-05-15 14:33:05,515 INFO [SpringApplicationShutdownHook] c.z.h.HikariDataSource [HikariDataSource.java:351] HikariPool-1 - Shutdown completed.
+2026-05-15 14:56:54,253 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:54] Starting CommunityApplication using Java 17.0.15 with PID 10348 (E:\ai-learn\community\community\target\classes started by Administrator in E:\ai-learn\community\community)
+2026-05-15 14:56:54,255 INFO [restartedMain] c.n.c.CommunityApplication [SpringApplication.java:652] No active profile set, falling back to 1 default profile: "default"
+2026-05-15 14:56:54,277 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-15 14:56:54,277 INFO [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor [LogLevel.java:69] For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-15 14:56:54,759 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:114] Tomcat initialized with port 8080 (http)
+2026-05-15 14:56:54,765 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Initializing ProtocolHandler ["http-nio-8080"]
+2026-05-15 14:56:54,766 INFO [restartedMain] o.a.c.c.StandardService [DirectJDKLog.java:168] Starting service [Tomcat]
+2026-05-15 14:56:54,766 INFO [restartedMain] o.a.c.c.StandardEngine [DirectJDKLog.java:168] Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-15 14:56:54,791 INFO [restartedMain] o.s.b.w.c.s.WebApplicationContextInitializer [WebApplicationContextInitializer.java:77] Root WebApplicationContext: initialization completed in 514 ms
+2026-05-15 14:56:54,975 INFO [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:60] Adding welcome page template: index
+2026-05-15 14:56:55,100 INFO [restartedMain] o.a.c.h.Http11NioProtocol [DirectJDKLog.java:168] Starting ProtocolHandler ["http-nio-8080"]
+2026-05-15 14:56:55,111 INFO [restartedMain] o.s.b.t.TomcatWebServer [TomcatWebServer.java:240] Tomcat started on port 8080 (http) with context path '/community'
+2026-05-15 14:56:55,114 INFO [restartedMain] c.n.c.CommunityApplication [StartupInfoLogger.java:60] Started CommunityApplication in 1.089 seconds (process running for 1.576)

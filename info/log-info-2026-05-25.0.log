@@ -1,0 +1,4 @@
+2026-05-25 19:28:30,581 INFO [main] c.n.c.SensitiveTests [StartupInfoLogger.java:54] Starting SensitiveTests using Java 17.0.15 with PID 40288 (started by Administrator in E:\ai-learn\community\community)
+2026-05-25 19:28:30,586 INFO [main] c.n.c.SensitiveTests [SpringApplication.java:652] No active profile set, falling back to 1 default profile: "default"
+2026-05-25 19:28:31,342 INFO [main] o.s.b.w.a.WelcomePageHandlerMapping [WelcomePageHandlerMapping.java:60] Adding welcome page template: index
+2026-05-25 19:28:31,626 INFO [main] c.n.c.SensitiveTests [StartupInfoLogger.java:60] Started SensitiveTests in 1.282 seconds (process running for 2.101)
